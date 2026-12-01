@@ -23,7 +23,13 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
 - Enter the following command to install script in `usr/data` folder:
 
     ```
-    git clone --depth 1 https://github.com/Guilouz/Creality-Helper-Script.git /usr/data/helper-script
+    git clone --depth 1 https://github.com/Marv-In-Make/Creality-Helper-Script.git /usr/data/helper-script
+    ```
+
+- Already installed from the original Guilouz repository? Point it to the maintained fork:
+
+    ```
+    git -C /usr/data/helper-script remote set-url origin https://github.com/Marv-In-Make/Creality-Helper-Script.git
     ```
 
 - And enter this command to run the script:
@@ -31,6 +37,8 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
     ```
     sh /usr/data/helper-script/helper.sh
     ```
+
+- Once installed, the `helper` command is also available. See <a href="../command-line-snapshots-and-diagnostic">Command Line, Snapshots & Diagnostic</a>.
 
 <br />
 
@@ -101,7 +109,7 @@ This menu allows you to customize your printer:
 ## Backup & Restore Menu
 <hr>
 
-This menu allows you to backup and restore your configuration files:
+This menu allows you to backup and restore your configuration files, and to restore automatic configuration snapshots (see <a href="../command-line-snapshots-and-diagnostic">Command Line, Snapshots & Diagnostic</a>):
 
 <img src="../../assets/img/Creality-Helper-Script/Backup_Restore_Menu.png">
 
@@ -109,7 +117,7 @@ This menu allows you to backup and restore your configuration files:
 ## Tools Menu
 <hr>
 
-This menu allows you to perform different actions:
+This menu allows you to perform different actions, including running a diagnostic (see <a href="../command-line-snapshots-and-diagnostic">Command Line, Snapshots & Diagnostic</a>):
 
 <img src="../../assets/img/Creality-Helper-Script/Tools_Menu.png">
 

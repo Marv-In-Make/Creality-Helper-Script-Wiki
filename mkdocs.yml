@@ -2,7 +2,7 @@ site_name: Wiki for Creality Helper Script
 site_description: Documentation
 
 repo_name: GitHub
-repo_url: https://github.com/Guilouz/Creality-Helper-Script-Wiki
+repo_url: https://github.com/Marv-In-Make/Creality-Helper-Script-Wiki
 
 theme:
     name: material
@@ -118,6 +118,7 @@ nav:
         - Change Date & Time: firmwares/change-date-and-time.md
     - Helper Script for Creality:
         - Install Helper Script: helper-script/helper-script-installation.md
+        - Command Line, Snapshots & Diagnostic: helper-script/command-line-snapshots-and-diagnostic.md
         - K1 Series:
             - Install Menu: 
                 - Moonraker and Nginx: helper-script/moonraker-k1.md

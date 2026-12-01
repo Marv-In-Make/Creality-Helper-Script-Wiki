@@ -64,6 +64,9 @@ This allows to watch Klipper configuration folder and automatically backup to Gi
 
 - Once installed and configured, your Klipper configuration files will be automatically pushed to your GitHub repository.
 
+!!! Note
+    Your personal access token is stored in `/usr/data/helper-script-backup/git-backup/.git-credentials`, readable by root only. It is not written in the repository URL nor in the configuration folder. Installations made with an older version are migrated automatically when the Git Backup service starts.
+
 
 ## Usage
 <hr>
